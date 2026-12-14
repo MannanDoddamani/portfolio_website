@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mannan Doddamani</title>
+    <link rel="icon" type="image/png" href="md.png" />
+    <link rel="stylesheet" href="style.css" class="css" />
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <div class="head">
+      <div class="logo">
+        <img src="md.png" alt="image" />
+      </div>
+      <div class="nav">
+        <nav>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#project">Project</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+    <section class="hero-wrapper" id="home">
+      <div class="content">
+        <div class="circle"></div>
+        <div class="text">MANNAN</div>
+        <p id="typing-text"></p>
+      </div>
+    </section>
+
+    <div id="about">
+      <h2>ABOUT ME</h2>
+      <p>
+        Since I am a student of Information Science & Engineering, I am at the
+        present time investigating the wide field of technology, with an
+        emphasis on establishing a strong basis in both software development and
+        the fundamental principles of computer science.<br />
+
+        I take pleasure in filling the gap between logic and creativity—this
+        includes writing efficient code in C/C++ and Python as well as bringing
+        my ideas to life on the web with the help of HTML, CSS and JavaScript.
+        Since I think that the best way to learn is by building, I am currently
+        developing my personal portfolio website and also trying out some new
+        projects.<br />
+
+        My Core Toolkit:<br />
+
+        <br />
+        • Languages: C, C++, Python, JavaScript<br />
+
+        <br />
+        • Web Fundamentals: HTML, CSS, JavaScript<br />
+
+        <br />• Mindset: Curious, adaptable, and eager to solve real-world
+        problems<br /><br />
+
+        I am always looking to get in touch with tech professionals, mentors,
+        and fellow individuals so that I can learn about their experiences and
+        be able to share some of my own.<br />
+
+        Let's get in touch. You can send me a message here.<br />
+      </p>
+    </div>
+    <div id="skills">
+      <h1>Skills</h1>
+      <div class="skills-container">
+        <div class="skill-card">
+          <h3>
+            <button
+              class="card-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="skill-details-frontend"
+            >
+              Frontend
+            </button>
+          </h3>
+          <div class="skill-details" id="skill-details-frontend">
+            <p>Building responsive and interactive user interfaces.</p>
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>
+            <button
+              class="card-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="skill-details-backend"
+            >
+              Backend
+            </button>
+          </h3>
+          <div class="skill-details" id="skill-details-backend">
+            <p>Creating server-side logic and handling application data.</p>
+            <ul>
+              <li>Python</li>
+              <li>C</li>
+              <li>C++</li>
+            </ul>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>
+            <button
+              class="card-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="skill-details-data-science"
+            >
+              Data Science
+            </button>
+          </h3>
+          <div class="skill-details" id="skill-details-data-science">
+            <p>Analyzing data and building practical data-driven solutions.</p>
+            <ul>
+              <li>Python</li>
+              <li>Statistics</li>
+              <li>Data Analysis</li>
+            </ul>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>
+            <button
+              class="card-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="skill-details-core"
+            >
+              Core Skills
+            </button>
+          </h3>
+          <div class="skill-details" id="skill-details-core">
+            <p>Writing efficient solutions and solving algorithmic problems.</p>
+            <ul>
+              <li>C</li>
+              <li>C++</li>
+              <li>Python</li>
+              <li>Problem Solving</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="project">
+      <h1>Projects</h1>
+      <div class="project-container">
+        <div class="project-card">
+          <img
+            id="project-image-1"
+            src="project1.png"
+            alt="AI detecting fake news on a laptop"
+          />
+          <h3>
+            <button
+              class="card-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="project-image-1 project-description-1"
+            >
+              Fake News Detection
+            </button>
+          </h3>
+          <p id="project-description-1">
+            Created a Python script (<code>news.py</code>) that spots fake news
+            using a dataset of 300 real and fake articles. The code merges each
+            article's headline and text, cleans out punctuation and extra
+            symbols, and converts the words into numbers using TF-IDF. It trains
+            a Logistic Regression model on 75% of the data, tests accuracy on
+            the remaining 25%, and includes a simple function to test any new
+            headline on the spot.<br />
+            <a
+              class="project-repo-link"
+              href="https://github.com/MannanDoddamani/Fake_news_detection"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View GitHub repository</a
+            >
+          </p>
+        </div>
+        <div class="project-card">
+          <img id="project-image-2" src="project2.png" alt="Project 2" />
+          <h3>
+            <button
+              class="card-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="project-image-2 project-description-2"
+            >
+              Project 2
+            </button>
+          </h3>
+          <p id="project-description-2">Description of Project 2.</p>
+        </div>
+        <div class="project-card">
+          <img id="project-image-3" src="project3.png" alt="Project 3" />
+          <h3>
+            <button
+              class="card-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="project-image-3 project-description-3"
+            >
+              Project 3
+            </button>
+          </h3>
+          <p id="project-description-3">Description of Project 3.</p>
+        </div>
+      </div>
+    </div>
+    <div id="contact">
+      <div class="contact-links">
+        <div class="contact-images">
+          <a
+            href="https://www.linkedin.com/in/mannan-abduljafar-doddamani-325468342/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/3840px-LinkedIn_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+              alt="LinkedIn"
+            />
+          </a>
+          <a
+            href="https://github.com/MannanDoddamani"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/github-white-icon.png"
+              alt="GitHub"
+            />
+          </a>
+          <a
+            href="https://leetcode.com/u/Mannan_Doddamani/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="https://leetcode.com/static/images/LeetCode_logo_rvs.png"
+              alt="LeetCode"
+            />
+          </a>
+          <a
+            href="mailto:mannandoddamani@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="https://static.vecteezy.com/system/resources/previews/022/613/021/non_2x/google-mail-gmail-icon-logo-symbol-free-png.png"
+              alt="Gmail"
+            />
+          </a>
+        </div>
+        <h3>Mannan Abduljafar Doddamani</h3>
+        <h4>@ All Rights Reserved</h4>
+      </div>
+      <div class="contact-form">
+        <h1>CONTACT ME</h1>
+        <input type="text" placeholder="Enter your name" />
+        <br /><br />
+        <input type="email" placeholder="Enter your email" />
+        <br /><br />
+        <textarea placeholder="Enter your message" rows="5"></textarea>
+        <br /><br />
+        <button type="submit" class="submit-btn">SUBMIT</button>
+      </div>
+    </div>
+  </body>
+</html>
